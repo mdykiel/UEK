@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikacja Testowa - UEK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Aplikacja Testowa UEK</h1>
+            <p class="subtitle">Prosta aplikacja demonstracyjna</p>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>Kalkulator Prosty</h2>
+                <div class="calculator">
+                    <input type="number" id="num1" placeholder="Liczba 1">
+                    <select id="operator">
+                        <option value="+">+</option>
+                        <option value="-">-</option>
+                        <option value="*">×</option>
+                        <option value="/">÷</option>
+                    </select>
+                    <input type="number" id="num2" placeholder="Liczba 2">
+                    <button onclick="calculate()">Oblicz</button>
+                </div>
+                <div id="result" class="result"></div>
+            </section>
+
+            <section class="card">
+                <h2>Lista Zadań</h2>
+                <div class="todo-app">
+                    <input type="text" id="taskInput" placeholder="Wpisz nowe zadanie">
+                    <button onclick="addTask()">Dodaj</button>
+                    <ul id="taskList"></ul>
+                </div>
+            </section>
+
+            <section class="card info">
+                <h2>Informacje</h2>
+                <p>Ta aplikacja zawiera:</p>
+                <ul>
+                    <li>Prosty kalkulator matematyczny</li>
+                    <li>Listę zadań do wykonania</li>
+                    <li>Responsywny design</li>
+                    <li>Interaktywne elementy JavaScript</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 UEK - Aplikacja testowa</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
